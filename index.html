@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LEOUIN لعوين</title>
+<meta name="description" content="LEOUIN لعوين : résumés, QCM, exercices corrigés et animations pour 3AS, 4AS et 7D. Prof. Cheikhabdellahi Abedda.">
+<meta property="og:title" content="LEOUIN لعوين — 3AS · 4AS · 7D">
+<meta property="og:description" content="Résumés, QCM notés sur 20, exercices corrigés, animations.">
+<meta name="theme-color" content="#0b2a5b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="katex.css">
+<style>
+:root{color-scheme:light;--b:#0069d9;--n:#0b2a5b;--o:#ff9913;--p:#e8f3fd;--ink:#14233b;--mut:#51617a;--ok:#0c7a43;--no:#c0271c;--l:#cfdff0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Segoe UI","Noto Sans Arabic","Noto Naskh Arabic",Roboto,Tahoma,"DejaVu Sans",sans-serif;padding-bottom:84px;overflow-x:clip}
+h1,h2,h3{line-height:1.25;margin:0;color:var(--n)}p{margin:0}
+[dir=ltr]{text-align:left}[dir=rtl]{text-align:right}
+.w{max-width:860px;margin:auto;padding:0 16px}
+button,input,select{font:inherit;color:inherit;min-height:46px;border-radius:10px}
+button{cursor:pointer;border:0;background:var(--b);color:#fff;font-weight:700;padding:8px 18px}
+button.s{background:#fff;color:var(--b);border:2px solid var(--b)}
+button:disabled{opacity:.45}
+input,select{border:1.5px solid #8fa9c6;background:#fff;padding:6px 10px;width:100%}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+a{color:var(--b)}
+header{border-bottom:5px solid var(--o);background:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+header img{height:60px;display:block}header b{color:var(--b);font-size:26px}
+nav{position:fixed;inset:auto 0 0;background:var(--n);display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;max-width:170px;text-align:center;color:#c9dcf5;text-decoration:none;padding:9px 2px 7px;font-size:14px;line-height:1.3;border-top:4px solid transparent}
+nav a small{display:block;font-size:13px}nav a[aria-current]{color:#fff;font-weight:700;border-color:var(--o)}
+.hero{background:var(--p);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 42%;align-items:end;gap:12px}
+.hero img{width:100%;max-width:300px;display:block;justify-self:end;mix-blend-mode:multiply}
+.hero h1{font-size:clamp(24px,6.6vw,42px)}.hero .w>div>*{margin-bottom:12px}.hero .w>div{padding:22px 0 10px}
+.cd{background:var(--n);color:#fff;padding:18px 0}.cd h2{color:#fff;font-size:19px;margin-bottom:10px}
+.cd dl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0;text-align:center}
+.cd dl div{display:flex;flex-direction:column-reverse}.cd dd{margin:0;font-size:clamp(28px,9vw,46px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}.cd dt{font-size:14px;color:#c9dcf5}
+.cd form{display:flex;gap:8px}.cd input{color:var(--ink)}.cd button{flex:none;background:var(--o);color:#1d1400}
+.lnk{background:none!important;color:#c9dcf5!important;text-decoration:underline;font-weight:400;padding:0}
+.sub{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0}
+.sub a{display:block;text-decoration:none;color:#fff;background:var(--b);border-radius:16px;padding:20px}
+.sub a+a{background:var(--n)}.sub b{display:block;font-size:24px;line-height:1.3}
+.bar{height:9px;background:#ffffff40;border-radius:9px;margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--o)}
+.about{display:flex;gap:16px;align-items:center;border-top:2px solid var(--l);padding:20px 0}.about img{width:140px;flex:none}
+.top{padding:20px 0 12px}.top h1{font-size:28px}.top p{color:var(--mut)}
+.list{list-style:none;margin:0;padding:0}
+.list a{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:14px 2px;border-bottom:1.5px solid var(--l);text-decoration:none;color:inherit}
+.list b{display:block;color:var(--n);font-size:18px}.list span{color:var(--mut)}
+.note{font-weight:800;color:var(--ok);white-space:nowrap;direction:ltr}.note.z{color:var(--mut);font-weight:400}.note.f{color:var(--no)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:2px solid var(--l);margin-bottom:18px;position:sticky;top:0;background:#fff;z-index:3}
+.tabs a{text-align:center;padding:12px 2px;text-decoration:none;color:var(--mut);line-height:1.25;border-bottom:4px solid transparent;margin-bottom:-2px;font-size:15px}
+.tabs a[aria-current]{color:var(--b);font-weight:700;border-color:var(--o)}
+.fr{direction:ltr;text-align:left}
+.res ul{margin:0;padding:0;list-style:none}
+.res li{padding:9px 0;border-bottom:1px solid var(--l)}
+.m{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:2px 0}
+.katex{font-size:1.1em}
+figure{margin:16px 0;background:var(--p);border-radius:14px;padding:10px}figure svg{display:block;width:100%;max-width:460px;margin:auto}
+figure text{font:italic 15px Georgia,serif;fill:var(--ink)}
+.q{font-size:18px;margin:16px 0;font-weight:600}
+.opt{display:block;width:100%;background:#fff;color:var(--ink);border:2px solid var(--l);text-align:left;font-weight:400;margin-bottom:10px;padding:11px 14px}
+.opt[aria-pressed=true]{border-color:var(--b);background:var(--p);font-weight:600}
+.pr{height:8px;background:var(--l);border-radius:8px;overflow:hidden}.pr i{display:block;height:100%;background:var(--o)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}
+.score{background:var(--n);color:#fff;border-radius:16px;padding:22px;text-align:center}.score b{display:block;font-size:54px;line-height:1.1;direction:ltr}
+.cor{padding:14px 0;border-bottom:1.5px solid var(--l)}.cor p{margin:5px 0}.g{color:var(--ok);font-weight:600}.r{color:var(--no);font-weight:600}
+.ex{border-bottom:3px solid var(--l);padding:6px 0 22px;margin-bottom:18px}.ex h2{font-size:20px}.ex .e p{margin:9px 0}
+.tm{display:flex;gap:8px;align-items:center;background:var(--p);border-radius:12px;padding:8px 12px;margin:12px 0;flex-wrap:wrap}
+.tm output{font-size:28px;font-weight:800;color:var(--n);font-variant-numeric:tabular-nums;direction:ltr;margin-inline-end:auto}.tm output.f{color:var(--no)}
+.sol{background:#f0faf4;border-radius:12px;padding:10px 14px;margin-top:12px}.sol p{margin:11px 0}
+.pf{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--p);padding:14px;border-radius:14px}.pf label{font-size:14px}.pf .x{grid-column:1/-1}
+.day h2{font-size:18px;color:var(--b);margin:20px 0 2px}
+.it{display:grid;grid-template-columns:30px 58px 1fr 46px;gap:8px;align-items:center;border-bottom:1px solid var(--l);padding:4px 0}
+.it input{width:24px;height:24px;min-height:0}.it.d span{text-decoration:line-through;color:var(--mut)}.it button{background:none;color:var(--no);padding:0;font-size:24px}
+.steps{padding-inline-start:22px}.steps li{margin:9px 0}
+.ins section{border-top:2px solid var(--l);padding:16px 0}.ins h2{font-size:20px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
+.hd{display:flex;gap:8px;align-items:center}.hd button{padding:4px 12px;min-height:44px}.hd a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 8px;border-radius:22px;background:var(--n);color:#fff;text-decoration:none;font-weight:700}
+.niv{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0}.niv button{background:#fff;color:var(--n);border:2px solid var(--l);font-size:17px;padding:8px 0;direction:ltr}.niv button[aria-pressed=true]{background:var(--n);color:#fff;border-color:var(--n)}
+.sub{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.sub a:nth-child(4n+2),.sub a:nth-child(4n+3){background:var(--n)}.sub a:nth-child(4n+4){background:var(--b)}.sub a{padding:18px 14px}.sub b{font-size:clamp(17px,4.9vw,21px)}
+.pro{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 24px}.pro a{border:2px solid var(--b);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink)}.pro b{display:block;color:var(--b);font-size:18px}
+canvas{display:block;width:100%;height:auto;background:#fff;border-radius:14px 14px 0 0}.scn{border:2px solid var(--n);border-radius:16px;overflow:hidden}.cap{background:var(--n);color:#fff;padding:12px 14px;min-height:88px}
+.ctl{display:flex;gap:8px;align-items:center;padding:10px 12px;background:var(--p)}.ctl input,.cur input{flex:1;padding:0;accent-color:var(--b);border:0;background:none}.cur{padding:12px 4px;display:block}.cur output{font-weight:800;color:var(--b);direction:ltr;display:inline-block}
+.real{border-top:3px solid var(--o);background:#fff7ea;padding:14px;margin:14px 0}
+.ag{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.ag a{text-decoration:none;color:var(--n);font-weight:700;line-height:1.4}.ag canvas{border:2px solid var(--l);border-radius:12px;margin-bottom:6px}
+.liv{display:grid;grid-template-columns:112px 1fr;gap:14px;padding:18px 0;border-bottom:2px solid var(--l)}.liv img{width:112px;border:1px solid var(--l);display:block}.liv h2{font-size:19px}.liv .row{margin:8px 0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 18px;border-radius:10px;background:var(--b);color:#fff;font-weight:700;text-decoration:none}.btn.s{background:#fff;color:var(--b);border:2px solid var(--b)}
+.fm{display:grid;gap:12px;background:var(--p);padding:16px;border-radius:14px;margin:14px 0}.msg{font-weight:700}.sol p{line-height:1.8}
+html[dir=ltr] .top p[style]{text-align:left!important}
+main .pages{max-width:900px;margin:auto}.pg{overflow-x:auto;border-block:1px solid var(--l)}.pg button{display:block;width:100%;padding:0;background:none;border-radius:0}.pg img{display:block;width:100%;height:auto}.pg.z button{width:230%}.pn{text-align:center;color:var(--mut);padding:6px 0 18px;font-size:14px}
+.pay{background:var(--n);color:#fff;border-radius:16px;padding:22px 18px;border-top:6px solid var(--o);margin-bottom:24px;text-align:start}.pay h2{color:#fff}.pay p{margin:10px 0}.pay .btn:not(.s){background:var(--o);color:#1d1400}
+.etp{padding:0;margin:12px 0;list-style:none;counter-reset:s}.etp li{counter-increment:s;position:relative;padding-block:8px;padding-inline-start:40px;line-height:1.8;border:0}.etp li::before{content:counter(s);position:absolute;inset-inline-start:0;top:10px;width:27px;height:27px;border-radius:50%;background:var(--o);color:#1d1400;font-weight:800;font-size:15px;line-height:27px;text-align:center}
+.apps{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.apps i{font-style:normal;font-weight:700;background:#fff;color:var(--n);border-radius:8px;padding:4px 14px}.num{font-size:22px;white-space:nowrap}.cp{background:none;border:1.5px solid #fff;color:#fff;padding:4px 14px;min-height:44px;margin-inline-start:6px}.px{font-size:26px}
+.tar{margin:12px 0}.tar div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff40}.tar dd{margin:0;font-weight:800;white-space:nowrap}.pay{padding-bottom:18px}
+.vl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:14px 0}.vc{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink);border:1.5px solid var(--l);border-radius:14px;overflow:hidden;padding-inline-end:14px}.vc span{flex:none;position:relative;width:104px;height:104px;background:#fff}.vc img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;display:block}.vc i{position:absolute;left:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:var(--o);color:#1d1400;font-style:normal;font-size:14px;display:grid;place-items:center}.vc em{position:absolute;right:6px;bottom:8px;font:700 13px/1 inherit;font-style:normal;font-size:13px;background:var(--n);color:#fff;border-radius:6px;padding:3px 6px}.vc b{display:block;line-height:1.45}.vc small{display:block;font-size:14px;color:var(--mut);margin-top:3px}
+.vd{display:block;width:100%;max-width:420px;max-height:78vh;margin:auto;background:#fff;border-radius:14px;aspect-ratio:9/16}
+/* cahiers */
+.cam{display:flex;align-items:center;gap:14px;background:var(--n);color:#fff;text-decoration:none;border-radius:12px;padding:14px;border-top:5px solid var(--o)}.cam i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--o);color:#1b1300;display:grid;place-items:center;font-style:normal;direction:ltr}.cam b,.cam span{display:block}.cam span{font-size:.9rem;opacity:.85}
+.tbl{border:2px solid var(--n);border-radius:14px;overflow:hidden;background:#fff;color:#12233d}.tbh{background:var(--n);color:#fff;padding:12px 14px;display:flex;gap:12px;align-items:baseline;font-size:1.1rem;font-weight:700}.tbh b{color:#ffb44a;font-size:.95rem;flex:none}.tbc{position:relative;height:min(58vh,520px);overflow:auto;padding:14px}.tbp{height:6px;background:#d5e3f2}.tbp i{display:block;height:100%;width:0;background:var(--o);transition:width .4s}.tbl .ctl{padding:10px;justify-content:center}.ca,.cb{opacity:0;transition:opacity .5s,transform .5s;transform:translateY(8px)}.ca.vis,.cb.vis{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.ca,.cb{transition:none}}
+.px2{list-style:none;margin:8px 0;padding:0}.px2 li{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--l);padding:6px 0}.px2 span,.pt td+td{font-weight:700}small{font-weight:400}.pay .tb.pt{border-color:#ffffff55}.pay .pt table{color:#fff}.pay .pt th{background:#ffffff22;color:#fff;text-align:start}.pay .pt td{border-color:#ffffff33}.pay .px2 li{border-color:#ffffff40}
+.st{font-size:17px;color:var(--b);margin:20px 0 8px}.nu{color:var(--b)}.tr{font-style:normal;color:var(--b);margin-inline-end:6px}b.k{color:var(--ok)}.res>p{margin:9px 0}
+.tb{overflow-x:auto;margin:12px 0;border:1.5px solid var(--l);border-radius:12px}.tb table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}.tb th{background:#dfe9f9;color:var(--n);text-align:left}.tb th,.tb td{padding:8px 10px;border-bottom:1px solid var(--l);border-inline-end:1px solid var(--l);vertical-align:top;min-width:64px}.tb tr:last-child td{border-bottom:0}.tb .c3{font-size:14px}.tb .c3 td,.tb .c3 th{padding:7px 7px;min-width:0}.tb .c4{min-width:480px}.tb .c5{min-width:520px}
+pre{background:#f1f4f8;border-inline-start:4px solid var(--b);border-radius:8px;padding:12px;overflow-x:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;margin:12px 0}
+.tui{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.tui.g{grid-template-columns:1fr}.tui img,.tui .im{width:100%;max-width:300px!important;height:auto;display:block;margin:auto}.gd{overflow-x:auto;margin:12px 0;background:#fff;border:1.5px solid var(--l);border-radius:12px;padding:8px}.gd img{display:block;margin:auto;height:auto}.gd.l img{width:620px;max-width:none!important}.im{display:block;min-height:90px;background:var(--p);border-radius:8px}
+@media(min-width:700px){.tui{grid-template-columns:repeat(4,1fr)}.tui.g{grid-template-columns:1fr 1fr}.gd.l img{max-width:100%!important}}
+.fq{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.25}.fq i{font-style:normal;padding:0 4px}.fq i+i{border-top:1.5px solid}.fr u{white-space:pre;text-decoration:none;border-bottom:1.5px dotted var(--mut)}
+/* résumés */
+.nw{white-space:nowrap;display:inline-block;max-width:100%}
+.chb{background:#1546a8 linear-gradient(#ffffff14 1px,transparent 1px) 0 0/22px 22px;background-image:linear-gradient(#ffffff17 1px,transparent 1px),linear-gradient(90deg,#ffffff17 1px,transparent 1px),linear-gradient(120deg,#0b2a5b,#0069d9);background-size:22px 22px,22px 22px,auto;color:#fff;border-bottom:4px solid var(--o);padding:20px 0}
+.chb .w{display:flex;gap:16px;align-items:center}.chb b{font-size:54px;line-height:1;font-weight:800}.chb .w>div{border-inline-start:2px solid #ffffff66;padding-inline-start:16px}.chb h1{color:#fff;font-size:24px}.chb a{color:#cfe3fb;font-size:15px}.chb p{color:#cfe3fb;font-size:15px}
+.res h2{display:flex;gap:12px;align-items:center;font-size:20px;color:var(--n);margin:34px 0 14px;padding-bottom:8px;border-bottom:2px solid #9fd0f0}.res h2 i{flex:none;font:700 15px/1 inherit;font-style:normal;background:var(--b);color:#fff;border-radius:6px;min-width:34px;padding:8px 6px;text-align:center}
+.bk{border-radius:14px;padding:14px 16px;margin:12px 0;border:1.5px solid var(--l)}.bk p{margin:6px 0}.bk>b{display:inline-block;font-size:14px;color:var(--b)}.bk h3{font-size:17px;margin:2px 0 6px}.bk.P li{border:0;padding:6px 0}
+.bk.D{background:#e8f3fd;border-color:#e8f3fd}.bk.P{border-color:#8cc4ee;background:#fff}
+.bk.F{background:#fff6dd;border-color:#f3c765;text-align:center}.bk.F p{margin:8px 0;font-size:17px}
+.bk.M{background:#ecf8f1;border-color:#ecf8f1}.bk.M>b{color:var(--ok)}.bk ol{margin:0;padding:0;list-style:none;counter-reset:a}.bk ol li{counter-increment:a;position:relative;padding:6px 0 6px 38px;border:0}.bk ol li::before{content:counter(a);position:absolute;left:0;top:6px;width:26px;height:26px;border-radius:50%;background:var(--ok);color:#fff;font:700 14px/26px inherit;text-align:center;font-weight:700;line-height:26px;font-size:14px}
+.bk.E{border-color:#f0a35e;padding-top:0}.bk.E>b{background:#e06a10;color:#fff;border-radius:0 0 8px 8px;padding:3px 12px}.bk.E>div{border-top:1.5px dashed #f0a35e;margin-top:10px;padding-top:6px}
+.bk.A{background:#fdeeed;border-color:#fdeeed}.bk.A>b{color:var(--no)}
+.res figure.fx{background:#fff;border:1.5px solid var(--l);display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:end;padding:14px 10px}.fx div{flex:0 1 auto;text-align:center}.fx.n2 div{flex:1 1 140px}.fx.n3 div{flex:1 1 95px}.fx img{height:auto;display:block;margin:auto}.fx figcaption{font-size:14px;color:var(--mut);margin-top:6px;width:100%;text-align:center}
+.vu{font-size:21px;margin:30px 0 12px}.ph{font-size:16px;margin:20px 0 6px}.ag small{display:block;font-weight:400;font-size:14px;color:var(--mut);line-height:1.4;margin-top:3px}
+.sim{display:flex;gap:14px;align-items:center;border:1.5px solid var(--l);border-radius:14px;padding:12px;margin:10px 0;text-decoration:none;color:var(--ink);direction:ltr}.sim i{flex:none;font-style:normal;font-weight:800;background:var(--n);color:#fff;border-radius:10px;padding:14px 9px;font-size:14px}.sim b{display:block;color:var(--b)}.sim span{font-size:15px;color:var(--mut)}
+.puce{display:flex;flex-wrap:wrap;gap:8px}.puce button{background:#fff;color:var(--n);border:1.5px solid var(--l);border-radius:23px;padding:6px 16px;font-weight:600}.puce button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#1d1400}
+.src{font-size:13px;color:var(--mut);margin:24px 0}.but{margin:16px 0 0}
+@media(max-width:420px){nav a{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="#accueil" aria-label="LEOUIN لعوين"><img src="logo.png" alt="LEOUIN لعوين"></a><div class="hd"><button class="s" id="lg"></button><a href="#compte" id="cp"></a></div></div></header>
+<main id="app"><div class="w top">جارٍ التحميل…</div></main>
+<nav id="nav"></nav>
+<script src="katex.js"></script>
+<script src="contenu.js"></script>
+<script src="contenu-3as.js"></script>
+<script src="contenu-4as.js"></script>
+<script src="cahier-i1.js"></script>
+<script src="cahier-t1.js"></script>
+<script src="cahier-p2.js"></script>
+<script src="cahier-t2.js"></script>
+<script src="cahier-i2.js"></script>
+<script src="cahier-t3.js"></script>
+<script src="cahier-i3.js"></script>
+<script src="plus-1as.js"></script><script src="plus-2as.js"></script><script src="plus-3as.js"></script><script src="plus-4as.js"></script><script src="plus-7d.js"></script>
+<script src="animations.js"></script><script src="animations2.js"></script>
+<script src="simulations.js"></script>
+<script src="figures.js"></script>
+<script src="resumes.js"></script>
+<script src="livres.js"></script>
+<script src="videos.js"></script>
+<script>
+{
+const $=(s,e=document)=>e.querySelector(s), app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* ---- mémoire du téléphone ---- */
+let S={note:{},plan:[],bac:'',lang:'ar',n:'7D',nom:'',ecole:'',cle:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem('leouin')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('leouin',JSON.stringify(S))}catch(e){}};
+/* ---- formules ---- */
+const T=s=>{const a=s.split('$');return a.map((p,i)=>{if(!(i%2))return i?p.replace(/^[.,;)]+/,''):p;
+ const f='<span class="m">'+katex.renderToString(p,{throwOnError:false,output:'html',strict:'ignore'})+'</span>',c=(a[i+1]||'').match(/^[.,;)]+/);return c?`<span class="nw">${f}${c[0]}</span>`:f}).join('')};
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const L=(a,f)=>S.lang==='fr'?f:a;
+const NIV=['1AS','2AS','3AS','4AS','7D'],MAT={math:['الرياضيات','Mathématiques'],pc:['الفيزياء والكيمياء','Physique-Chimie'],tec:['التكنولوجيا','Technologie'],inf:['المعلوماتية','Informatique']};
+const mt=m=>L(...MAT[m]),nom=c=>L(c.ar,c.fr),liste=(n,m)=>CONTENU.filter(c=>c.n===n&&(!m||c.m===m)),mats=n=>Object.keys(MAT).filter(m=>liste(n,m).length);
+/* chaque réponse commence à la ligne, numéro en gras */
+const PH=l=>l.map(x=>'<p>'+T(x).replace(/^((?:[a-h]|\d)\))/,'<b>$1</b>')+'</p>').join('');
+/* blocs des cahiers : paragraphes, tableaux, programmes, figures, encadrés */
+const im=i=>{if(!IMG[i])return `<span class="im" data-i="${i}"></span>`;const[w,h,d]=IMG[i];return `<img src="data:image/webp;base64,${d}" width="${w}" height="${h}" style="max-width:min(100%,${Math.round(w/1.7)}px)" alt="">`};
+const BL=l=>l.map(b=>{const k=b[0],x=b[1];
+ if(k==='p')return '<p>'+x.replace(/^(▶|(?:[a-h]|\d)\))\s*/,(m,a)=>a==='▶'?'<i class="tr">▸</i>':`<b class="nu">${a}</b> `)+'</p>';
+ if(k==='h')return `<h3 class="st">${x}</h3>`;
+ if(k==='C')return `<pre>${x}</pre>`;
+ if(k==='T'){const e=x[0].some(c=>c),n=Math.max(...x.map(r=>r.length));return `<div class="tb"><table class="c${n}">${x.map((r,i)=>'<tr>'+r.map(c=>i||!e?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')}</table></div>`}
+ if(k==='I')return x.length>1?`<div class="tui${b[2]>172?' g':''}">${x.map(im).join('')}</div>`:`<div class="gd${b[2]>300?' l':''}">${im(x[0])}</div>`;
+ if(k==='E')return `<div class="bk E"><b>Application</b>${BL(x)}<div>${BL(b[2])}</div></div>`;
+ return `<div class="bk ${k}">${k==='F'?'':`<b>${{A:'Attention',P:x}[k]||NB[k]}</b>`}${x&&k!=='P'?`<h3>${x}</h3>`:''}${BL(b[2])}</div>`}).join('');
+/* figures d'un cahier : chargées seulement à l'ouverture du chapitre */
+const charge={},figs=id=>{const k=id.slice(0,2);if(!LEC[id])return;const pose=()=>app.querySelectorAll('.im').forEach(e=>{const i=e.dataset.i;if(IMG[i])e.outerHTML=im(i)});if(!charge[k])charge[k]=new Promise((o,r)=>{const s=document.createElement('script');s.src=`images-${k}.js`;s.onload=o;s.onerror=()=>{delete charge[k];r()};document.head.append(s)});charge[k].then(pose).catch(()=>{})};
+const ch=id=>CONTENU.find(c=>c.id===id);
+const nf=n=>String(n).replace('.',',');
+const note=id=>S.note[id]==null?'<span class="note z">—</span>':`<span class="note ${S.note[id]<10?'f':''}">${nf(S.note[id])}/20</span>`;
+
+/* ---- figures ---- */
+const A=(x1,y1,x2,y2,c)=>{const a=Math.atan2(y2-y1,x2-x1),p=d=>(x2-11*Math.cos(a+d)).toFixed(1)+','+(y2-11*Math.sin(a+d)).toFixed(1);
+ return `<line x1="${x1}" y1="${y1}" x2="${x2-6*Math.cos(a)}" y2="${y2-6*Math.sin(a)}" stroke="${c}" stroke-width="2.5"/><path d="M${x2},${y2}L${p(.42)}L${p(-.42)}Z" fill="${c}"/>`};
+const N='#0b2a5b',B='#0069d9',R='#c0271c',O='#b86500';
+/* étiquette de vecteur : lettre surmontée d'une flèche */
+const V=(x,y,t,s,c)=>`<text x="${x}" y="${y}" style="fill:${c}">${t}<tspan dy="4" font-size="11">${s}</tspan></text><path d="M${x},${y-15}h12m-4,-3l4,3l-4,3" fill="none" stroke="${c}" stroke-width="1.4"/>`;
+const X=(x,y,t,c=N)=>`<text x="${x}" y="${y}" style="fill:${c}">${t}</text>`;
+const curve=(f,a,b,sx,sy,ox,oy)=>{let d='';for(let i=0;i<=80;i++){const x=a+(b-a)*i/80;d+=(i?'L':'M')+(ox+x*sx).toFixed(1)+','+(oy-f(x)*sy).toFixed(1)}return d};
+const P=(d,c,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" ${x}/>`, D='stroke-dasharray="5 4" stroke-width="1.5"';
+const FIG={
+complexe:['Module et argument du point M(z)',240,()=>A(40,200,400,200,N)+A(70,225,70,20,N)+A(70,200,270,70,B)+P('M270,70V200M270,70H70',O,D)+P('M125,200A55,55 0 0 0 116,170',R)+X(278,66,'M(z)')+X(264,219,'a')+X(52,75,'b')+X(135,185,'θ',R)+X(150,125,'|z|',B)+X(55,216,'O')],
+lnexp:['Courbes de exp et ln, symétriques par rapport à y = x',300,()=>A(20,190,430,190,N)+A(190,290,190,12,N)+P('M95,285L355,25',O,D)+P(curve(Math.exp,-4,1.48,40,40,190,190),B)+P(curve(Math.log,.1,5.6,40,40,190,190),R)+X(255,30,'exp',B)+X(395,115,'ln',R)+X(345,55,'y = x',O)+X(172,148,'1')+X(224,208,'1')+X(174,207,'O')],
+projectile:['Projectile lancé avec un angle α',240,()=>A(30,200,440,200,N)+A(50,220,50,15,N)+P(curve(x=>x*(1-x)*4,0,1,340,125,50,200),B)+A(50,200,106,118,R)+A(220,75,220,135,O)+P('M220,75H50M220,75V200',N,D)+P('M80,200A30,30 0 0 0 67,175',R)+V(74,116,'v','0',R)+V(228,130,'g','',O)+X(84,188,'α',R)+X(32,80,'h')+X(215,68,'S')+X(385,220,'P')+X(210,220,'d/2')+X(35,217,'O')],
+incline:['Forces sur un solide, plan incliné sans frottement',230,()=>`<path d="M40,205H410L410,40Z" fill="#cfe2f5" stroke="${N}" stroke-width="2"/><g transform="translate(240,116) rotate(-24)"><rect x="-26" y="-32" width="52" height="32" fill="${B}"/></g>`+A(233,101,233,196,R)+A(233,101,197,20,O)+P('M100,205A60,60 0 0 0 95,181',N)+V(241,190,'P','',R)+V(174,38,'R','',O)+X(108,198,'α')],
+condensateur:['Déviation d\'un électron (q négative) entre les plaques',250,()=>`<rect x="90" y="40" width="190" height="9" fill="${R}"/><rect x="90" y="190" width="190" height="9" fill="${N}"/>`+P('M20,120H430',N,D)+A(20,120,85,120,B)+P(curve(x=>x*x,0,1,190,42,90,120),B)+A(280,78,390,29,B)+A(250,60,250,180,O)+A(150,115,150,65,R)+X(180,34,'+ + + +',R)+X(180,217,'– – – –')+V(35,112,'v','0',B)+V(259,172,'E','',O)+V(158,82,'F','',R)+P('M330,120A50,50 0 0 0 324,58',N,D)+X(346,96,'θ')+X(92,138,'O')+X(284,74,'S')],
+satellite:['Satellite en orbite circulaire autour de la Terre',260,()=>`<circle cx="190" cy="140" r="52" fill="${B}"/>`+P('M190,30A110,110 0 1 1 189.9,30',N,D)+`<rect x="257" y="52" width="20" height="20" fill="${O}"/>`+A(262,68,214,116,R)+A(267,62,215,10,B)+P('M190,140L267,62',N,D)+V(240,112,'F','',R)+V(196,22,'v','',B)+X(172,146,'O','#fff')+X(286,60,'m')+X(206,134,'r','#fff')],
+lorentz:['Particule positive, champ B entrant dans la figure',240,()=>{let s='';for(let x=130;x<420;x+=48)for(let y=30;y<230;y+=48)s+=`<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="${O}" stroke-width="1.5"/><path d="M${x-5},${y-5}l10,10m0,-10l-10,10" stroke="${O}" stroke-width="1.5"/>`;return s+P('M110,10V230',N,D)+P('M110,200A85,85 0 0 0 110,30',B)+A(30,200,110,200,B)+A(110,200,110,140,R)+`<circle cx="110" cy="200" r="6" fill="${N}"/>`+V(45,190,'v','0',B)+V(86,160,'F','',R)+V(389,60,'B','',O)}],
+cinetique:['Disparition du réactif et temps de demi-réaction',230,()=>A(50,195,430,195,N)+A(60,210,60,15,N)+P(curve(x=>Math.pow(.5,x),0,4,85,140,60,195),B)+P('M60,125H145V195',R,D)+X(68,22,'[A]')+X(30,60,'C₀')+X(18,130,'C₀/2',R)+X(134,214,'t½',R)+X(425,214,'t')],
+dosage:['Dosage d\'un acide faible par une base forte',260,()=>{const f=v=>v<.02?3+90*v*(1):v<.985?4.8+Math.log10(v/(1-v)):v<1.015?8.34+(v-1)*115:11.9+Math.log10((v-1)/(1+v)*2);let d='';for(let i=0;i<=400;i++){const v=.03+1.6*i/400;d+=(i?'L':'M')+(60+v*190).toFixed(1)+','+(225-Math.min(13,Math.max(0,f(v)))*15).toFixed(1)}
+ return A(50,225,430,225,N)+A(60,240,60,12,N)+P(d,B)+P('M60,153H155V225',O,D)+P('M60,100H250V225',R,D)+`<circle cx="250" cy="100" r="5" fill="${R}"/><circle cx="155" cy="153" r="5" fill="${O}"/>`+X(68,24,'pH')+X(258,112,'E',R)+X(22,158,'pKa',O)+X(20,105,'pH',R)+'<text x="40" y="109" style="fill:'+R+';font-size:11px">E</text>'+X(134,245,'VbE/2',O)+X(240,245,'VbE',R)+X(420,245,'Vb')}]};
+const fig=k=>{const[f,h,g]=FIG[k];return `<figure><svg viewBox="0 0 450 ${h}" role="img" aria-label="${esc(f)}">${g()}</svg><figcaption class="fr">${f}</figcaption></figure>`};
+
+/* ---- pages ---- */
+const bac=()=>S.n==='7D'?DATE_BAC||S.bac:S.n==='3AS'||S.n==='4AS'?DATE_BREVET:'';
+let editBac=false;
+const nivs=()=>`<div class="niv" role="group" aria-label="${L('القسم','Classe')}">${NIV.map(n=>`<button data-n="${n}" aria-pressed="${n===S.n}">${n}</button>`).join('')}</div>`;
+const bindNiv=f=>app.querySelectorAll('.niv button').forEach(b=>b.onclick=()=>{S.n=b.dataset.n;save();f()});
+const cartes=()=>`<div class="sub">${mats(S.n).map(m=>{const l=liste(S.n,m),n=l.filter(c=>S.note[c.id]>=10).length;
+  return `<a href="#s-${m}"><b>${mt(m)}</b>${L(`الدروس: ${l.length} · نجحت في ${n}`,`${l.length} chapitres · ${n} réussis`)}<div class="bar"><i style="width:${100*n/l.length}%"></i></div></a>`}).join('')}</div>`;
+function accueil(){
+ app.innerHTML=`<div class="hero"><div class="w"><div><h1>${S.nom?L('مرحبًا ','Bonjour ')+esc(S.nom):L('تعلّم وراجع مع لعوين','Apprendre et réviser avec Leouin')}</h1><p>${L('ملخصات وأسئلة وتمارين محلولة ورسوم متحركة.','Résumés, QCM, exercices corrigés et animations.')}</p><p><b dir="ltr">Prof. Cheikhabdellahi Abedda</b></p></div><img src="prof.jpg" alt="Prof. Cheikhabdellahi Abedda"></div></div>
+ <div class="cd"><div class="w" id="cd"></div></div>
+ <div class="w">${nivs()}${cartes()}
+ <div class="pro"><a href="#videos"><b>${L('فيديوهات الشرح','Vidéos de cours')}</b>${L('دروس مشروحة خطوة خطوة','Des leçons expliquées pas à pas')}</a><a href="#animations"><b>${L('الرسوم المتحركة','Animations')}</b>${L('ظواهر الفيزياء والرياضيات في الحياة اليومية','La physique et les maths dans la vie quotidienne')}</a><a href="#livres"><b>${L('كتب لعوين','Livres Leouin')}</b>${L('افتح كتابك برمز التفعيل','Ouvrir votre livre avec un code')}</a></div>
+ <div class="about"><img src="cachet.png" alt="${L('ختم الأستاذ','Cachet du professeur')}"><p>${L('الأستاذ الشيخ عبد الله آبده، أستاذ الرياضيات والفيزياء ومؤلف سلسلة «لعوين».','Cheikhabdellahi Abedda, professeur de mathématiques et de physique, auteur de la collection Leouin.')}<br><a href="#installer">${L('ثبّت التطبيق على هاتفك','Installer l\'application')}</a></p></div></div>`;
+ bindNiv(accueil);cd();
+}
+function cd(){
+ const e=$('#cd');if(!e)return;e.parentNode.hidden=false;
+ if(S.n!=='7D'&&!bac()){e.parentNode.hidden=true;return}
+ if(!bac()||editBac){e.innerHTML=`<h2>${L('العدّ التنازلي للبكالوريا','Compte à rebours du Bac')}</h2><form id="fb"><input type="date" id="db" required aria-label="${L('تاريخ أول يوم','Date du premier jour')}" value="${esc((S.bac||'').slice(0,10))}"><button>${L('حفظ','Enregistrer')}</button></form>`;
+  $('#fb').onsubmit=v=>{v.preventDefault();S.bac=$('#db').value+'T08:00';editBac=false;save();cd()};return}
+ e.innerHTML=`<h2>${S.n==='7D'?L('الوقت المتبقي قبل البكالوريا','Avant le Bac, il reste'):L('الوقت المتبقي قبل مسابقة ختم الدروس الإعدادية','Avant le BEPC, il reste')} · <span dir="ltr">${bac().slice(0,10).split('-').reverse().join('/')}</span></h2><dl>${L(['يوم','ساعة','دقيقة','ثانية'],['jours','heures','minutes','secondes']).map((t,i)=>`<div><dt>${t}</dt><dd id="c${i}">0</dd></div>`).join('')}</dl>${S.n!=='7D'||DATE_BAC?'':`<button class="lnk" id="eb">${L('تغيير التاريخ','Changer la date')}</button>`}`;
+ if($('#eb'))$('#eb').onclick=()=>{editBac=true;cd()};
+ tick();
+}
+function tick(){
+ if(!$('#c0'))return;let s=Math.max(0,Math.floor((new Date(bac())-Date.now())/1000));
+ [s/86400|0,(s%86400)/3600|0,(s%3600)/60|0,s%60].forEach((v,i)=>$('#c'+i).textContent=v);
+}
+function matiere(m){
+ if(!liste(S.n,m).length)return cours();
+ app.innerHTML=`<div class="cd"><div class="w" id="cd"></div></div><div class="w"><div class="top"><a href="#cours">${L('الدروس','Cours')}</a><h1>${mt(m)} <span dir="ltr">${S.n}</span></h1></div>
+ <ul class="list">${liste(S.n,m).map(c=>`<li><a href="#${c.id}"><div><b>${nom(c)}</b>${S.lang==='ar'?`<span dir="ltr">${c.fr}</span>`:''}</div>${note(c.id)}</a></li>`).join('')}</ul>
+ <div class="row"><button id="mx">${L('اختبار شامل','QCM général')}</button>${note(`mix-${S.n}-${m}`)}</div></div>`;
+ $('#mx').onclick=()=>{location.hash=`mix-${S.n}-${m}`};cd();
+}
+function cours(){app.innerHTML=`<div class="cd"><div class="w" id="cd"></div></div><div class="w"><div class="top"><h1>${L('الدروس','Cours')}</h1></div>${nivs()}${cartes()}</div>`;bindNiv(cours);cd()}
+/* résumé organisé comme dans les cahiers */
+const NB={D:'Définition',P:'Propriété',F:'À retenir',M:'Méthode',E:'Exemple',A:'Attention'};
+const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+function resume(c){
+ if(LEC[c.id]){let n=0;return LEC[c.id].map(b=>b[0]==='§'?`<h2><i>${ROM[n++]||n}</i>${b[1]}</h2>`:BL([b])).join('')}
+ const R=RES[c.id];let n=0,o='';
+ if(!R){c.resume.forEach(b=>{o+=typeof b==='string'?fig(b.slice(4)):`<h2><i>${ROM[n++]}</i>${T(b[0])}</h2><div class="bk P"><ul>${b[1].map(l=>`<li>${T(l)}</li>`).join('')}</ul></div>`});if(!PLUS[c.id])return o;o+=`<h2><i>${ROM[n++]}</i>Méthode et exemple</h2>`}
+ (R?[].concat(R).map(k=>Z[k]||k).join('\n'):PLUS[c.id]).split('\n').forEach(l=>{
+  const k=l[0],p=l.split('¦').slice(1);
+  if(k==='§')o+=`<h2><i>${ROM[n++]}</i>${T(l.slice(1))}</h2>`;
+  else if(k==='I'){const f=p[0].split(','),g=(p[1]||'').split(' · ');o+=`<figure class="fx n${f.length}">${f.map((i,j)=>`<div>${im(i)}${g.length===f.length&&g[j]?`<figcaption>${T(g[j])}</figcaption>`:''}</div>`).join('')}${g.length!==f.length&&p[1]?`<figcaption>${T(p[1])}</figcaption>`:''}</figure>`}
+  else if(k==='F')o+=`<div class="bk F">${p.map(x=>`<p>${T(x)}</p>`).join('')}</div>`;
+  else if(k==='A')o+=`<div class="bk A"><b>Attention</b>${p.map(x=>`<p>${T(x)}</p>`).join('')}</div>`;
+  else if(k==='E')o+=`<div class="bk E"><b>Exemple</b><p>${T(p[0])}</p><div>${p.slice(1).map(x=>`<p>${T(x)}</p>`).join('')}</div></div>`;
+  else if(k==='M')o+=`<div class="bk M"><b>Méthode</b><h3>${T(p[0])}</h3><ol>${p.slice(1).map(x=>`<li>${T(x)}</li>`).join('')}</ol></div>`;
+  else{const s=p.length>1;o+=`<div class="bk ${k}"><b>${NB[k]}</b>${s?`<h3>${T(p[0])}</h3>`:''}${(s?p.slice(1):p).map(x=>`<p>${T(x)}</p>`).join('')}</div>`}
+ });return o;
+}
+function chapitre(c,t){
+ S.n=c.n;save();
+ const tb=[['','ملخص','Résumé'],['-qcm','أسئلة','QCM'],['-exos','تمارين','Exercices']],an=ANIM.filter(a=>a.ch.includes(c.id)),ph=PHET.filter(p=>p[3].includes(c.id)),vs=VIDEOS.filter(v=>v.ch===c.id);
+ app.innerHTML=`<div class="chb"><div class="w"><b>${liste(c.n,c.m).indexOf(c)+1}</b><div><a href="#s-${c.m}">${mt(c.m)} <span dir="ltr">${c.n}</span></a><h1>${nom(c)}</h1>${S.lang==='ar'?`<p dir="ltr">${c.fr}</p>`:''}</div></div></div><div class="w">
+ <div class="tabs">${tb.map(x=>`<a href="#${c.id+x[0]}" ${x[0]===t?'aria-current="page"':''}>${L(x[1],x[2])}</a>`).join('')}</div><div id="z"></div></div>`;
+ if(t==='-qcm')qcm($('#z'),c.id,c.qcm);
+ else if(t==='-exos')exos($('#z'),c);
+ else $('#z').innerHTML='<div class="fr res" lang="fr">'+resume(c)+'</div>'+`<h2 class="vu">${L('الدرس المتحرك','Cours animé')}</h2><a class="cam" href="#c-${c.id}"><i>▶</i><div><b>${L('شاهد الدرس خطوة خطوة','Voir le cours pas à pas')}</b><span>${L('الملخص ثم تمرين محلول، ويعمل بدون إنترنت','Le résumé puis un exercice résolu, sans Internet')}</span></div></a>`+(vs.length?`<h2 class="vu">${L('فيديوهات الدرس','Vidéos du cours')}</h2><div class="vl">${vs.map(vcar).join('')}</div>`:'')+(an.length||ph.length?`<h2 class="vu">${L('شاهد وجرّب','Voir et expérimenter')}</h2><div class="ag">${an.map(vig).join('')}</div>${ph.map(sim).join('')}`:'')+`<div class="row"><button id="go">${L('ابدأ الأسئلة','Commencer le QCM')}</button></div>`;
+ if(!t)vignettes();figs(c.id);
+ if($('#go'))$('#go').onclick=()=>{location.hash=c.id+'-qcm'};
+}
+function qcm(z,id,src){
+ const Q=mix(src).map(q=>({q:q[0],ok:q[1],x:q[5],o:mix(q.slice(1,5).filter(x=>x!=null)),r:null}));let i=0;
+ const show=()=>{const q=Q[i];
+  z.innerHTML=`<div class="row" style="justify-content:space-between;margin-top:0"><b>${L(`السؤال ${i+1} من ${Q.length}`,`Question ${i+1} sur ${Q.length}`)}</b><span>${L('أفضل علامة','Meilleure note')} : ${note(id)}</span></div><div class="pr"><i style="width:${100*(i+1)/Q.length}%"></i></div>
+  <div class="fr" lang="fr"><p class="q">${T(q.q)}</p>${q.o.map((o,k)=>`<button class="opt" data-k="${k}" aria-pressed="${q.r===k}">${T(o)}</button>`).join('')}</div>
+  <div class="row"><button class="s" id="pv" ${i?'':'disabled'}>${L('السابق','Précédent')}</button><button id="nx" ${q.r==null?'disabled':''}>${i<Q.length-1?L('التالي','Suivant'):L('إنهاء وتصحيح','Terminer et corriger')}</button></div>`;
+  z.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{q.r=+b.dataset.k;z.querySelectorAll('.opt').forEach(y=>y.setAttribute('aria-pressed',y===b));$('#nx').disabled=false});
+  $('#pv').onclick=()=>{i--;show()};$('#nx').onclick=()=>{if(i<Q.length-1){i++;show()}else fin()}};
+ const fin=()=>{const n=Q.filter(q=>q.o[q.r]===q.ok).length,m=Math.round(n/Q.length*40)/2;
+  S.note[id]=Math.max(m,S.note[id]||0);save();
+  z.innerHTML=`<div class="score"><b>${nf(m)}/20</b>${L(`الإجابات الصحيحة: ${n} من ${Q.length}`,`${n} bonnes réponses sur ${Q.length}`)}<br>${m>=16?L('ممتاز، واصل هكذا.','Excellent, continuez.'):m>=10?L('جيد. راجع الأخطاء أسفله.','Bien. Revoyez les erreurs ci-dessous.'):L('أعد قراءة الملخص ثم حاول من جديد.','Relisez le résumé, puis réessayez.')}</div>
+  <div class="row"><button id="re">${L('أعد المحاولة','Recommencer')}</button></div><h2>${L('التصحيح','Correction')}</h2><div class="fr" lang="fr">${Q.map((q,k)=>{const g=q.o[q.r]===q.ok;return `<div class="cor"><p><b>${k+1}.</b> ${T(q.q)}</p>${g?'':`<p class="r">✗ Votre réponse : ${T(q.o[q.r])}</p>`}<p class="g">✓ ${T(q.ok)}</p><p>${T(q.x)}</p></div>`}).join('')}</div>`;
+  scrollTo(0,0);$('#re').onclick=()=>{qcm(z,id,id.startsWith('mix-')?tirage(...id.slice(4).split('-')):src);scrollTo(0,0)}};
+ show();
+}
+const tirage=(n,m)=>mix(liste(n,m).flatMap(c=>c.qcm)).slice(0,20);
+let TM=[];
+const ft=s=>[s/3600|0,(s%3600)/60|0,s%60].map(v=>String(v).padStart(2,'0')).join(':');
+function exos(z,c){
+ const D=L('ابدأ','Démarrer'),C=L('متابعة','Reprendre'),V=L('أظهر الحل','Voir la solution');
+ z.innerHTML=c.exos.map((x,i)=>`<section class="ex"><h2>${L('تمرين','Exercice')} ${i+1}</h2>
+ <div class="tm"><output id="t${i}">${ft(x.min*60)}</output><button data-a="${i}">${D}</button><button class="s" data-z="${i}">${L('إعادة','Remettre')}</button></div>
+ <div class="fr e" lang="fr">${x.b?BL(x.e):PH(x.e)}</div>
+ <div class="row"><button class="s" data-s="${i}" aria-expanded="false">${V}</button></div><div class="fr sol" lang="fr" id="s${i}" hidden>${x.b?BL(x.s):PH(x.s)}</div></section>`).join('');
+ TM=c.exos.map(x=>({left:x.min*60,end:0,min:x.min}));
+ const pause=t=>{t.left=Math.max(0,Math.ceil((t.end-Date.now())/1000));t.end=0};
+ z.onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.a!=null){const t=TM[d.a];if(t.end)pause(t);else if(t.left>0)t.end=Date.now()+t.left*1000;b.textContent=t.end?L('إيقاف','Pause'):C}
+  if(d.z!=null){const t=TM[d.z];t.end=0;t.left=t.min*60;$(`[data-a="${d.z}"]`).textContent=D}
+  if(d.s!=null){const s=$('#s'+d.s),t=TM[d.s];s.hidden=!s.hidden;b.textContent=s.hidden?V:L('أخفِ الحل','Masquer la solution');b.setAttribute('aria-expanded',!s.hidden);if(!s.hidden&&t.end){pause(t);$(`[data-a="${d.s}"]`).textContent=C}}
+  chrono()};
+}
+function chrono(){TM.forEach((t,i)=>{const o=$('#t'+i);if(!o)return;let s=t.end?Math.max(0,Math.ceil((t.end-Date.now())/1000)):t.left;
+ if(t.end&&!s){t.end=0;t.left=0;$(`[data-a="${i}"]`).textContent=L('انتهى الوقت','Temps écoulé');if(navigator.vibrate)navigator.vibrate(400)}
+ o.textContent=ft(s);o.className=s<60?'f':''})}
+
+/* ---- cours animé : le résumé du chapitre, dévoilé ligne par ligne comme au tableau ---- */
+function coursAnime(c){
+ const D=document.createElement('div'),X=c.exos[0],sc=[];D.innerHTML=resume(c);let cu=null;
+ [...D.children].forEach(e=>{if(e.tagName==='H2'){const i=e.querySelector('i');if(i)i.remove();cu={h:e.innerHTML,l:[]};sc.push(cu);return}if(!cu){cu={h:c.fr,l:[]};sc.push(cu)}cu.l.push(e)});
+ const ex=(t,h)=>{const d=document.createElement('div');d.className='bk '+t;d.innerHTML=h;return d};
+ sc.push({h:'Exercice résolu',l:[ex('E','<b>Énoncé</b>'+(X.b?BL(X.e):PH(X.e))),ex('M','<b>Solution</b>'+(X.b?BL(X.s):PH(X.s)))]});
+ /* étapes : chaque paragraphe, puce, ligne de tableau ou figure */
+ sc.forEach(s=>{s.st=[];s.l.forEach(e=>{const k=[...e.querySelectorAll('li,p,tr,h3,.fx>div,img,pre')].filter(x=>!x.parentElement.closest('li,p,tr,pre')&&!(x.tagName==='IMG'&&x.closest('.fx')));s.st.push(...(k.length&&!e.matches('p,li,pre')?k:[e]))})});
+ const N=sc.reduce((a,s)=>a+s.st.length,0);let i=0,k=0,on=true,to=0,v=1;
+ app.innerHTML=`<div class="w"><div class="top"><a href="#${c.id}">${nom(c)} <span dir="ltr">${c.n}</span></a><h1>${L('الدرس المتحرك','Cours animé')}</h1></div>
+ <div class="tbl" dir="ltr"><div class="tbh"><b id="sn"></b><span id="sh" class="fr" lang="fr"></span></div><div class="tbc fr res" lang="fr" id="sb"></div><div class="tbp"><i id="sp"></i></div>
+ <div class="ctl"><button id="pr" aria-label="${L('السابق','Partie précédente')}">◀</button><button id="pl"></button><button id="nx" aria-label="${L('التالي','Partie suivante')}">▶|</button><button class="s" id="vt">1×</button></div></div>
+ <div class="row"><a class="btn" href="#${c.id}-qcm">${L('ابدأ الأسئلة','Faire le QCM')}</a><a class="btn s" href="#${c.id}-exos">${L('التمارين','Exercices')}</a></div></div>`;
+ const sb=$('#sb'),avant=()=>sc.slice(0,i).reduce((a,s)=>a+s.st.length,0),pl=()=>{$('#pl').textContent=on?'❚❚':'▶';$('#pl').setAttribute('aria-label',L('تشغيل أو إيقاف','Lecture ou pause'))};
+ const open=()=>{k=0;const s=sc[i];$('#sn').textContent=(i+1)+'/'+sc.length;$('#sh').innerHTML=s.h;sb.replaceChildren(...s.l);s.st.forEach(e=>e.classList.add('ca'));s.st.forEach(e=>e.classList.remove('vis'));sb.scrollTop=0;figs(c.id);s.l.forEach(e=>{if(e.classList.contains('bk')||e.querySelector('table'))e.classList.add('cb')});s.l.forEach(e=>e.classList.remove('vis'));pas()};
+ const pas=()=>{clearTimeout(to);const s=sc[i];if(k>=s.st.length){if(i<sc.length-1)to=setTimeout(()=>{if(on){i++;open()}},2200/v);else{on=false;pl()}return}
+  const e=s.st[k++];e.classList.add('vis');s.l.forEach(b=>{if(b.contains(e))b.classList.add('vis')});$('#sp').style.width=100*(avant()+k)/N+'%';
+  const d=e.offsetTop+e.offsetHeight-sb.clientHeight+24;if(d>sb.scrollTop)sb.scrollTo({top:d,behavior:'smooth'});
+  if(on)to=setTimeout(pas,Math.max(1500,Math.min(7000,900+e.textContent.length*42))/v)};
+ $('#pl').onclick=()=>{if(!on&&i===sc.length-1&&k>=sc[i].st.length){i=0;on=true;pl();open();return}on=!on;pl();if(on)pas();else clearTimeout(to)};
+ $('#nx').onclick=()=>{if(i<sc.length-1){i++;open()}};$('#pr').onclick=()=>{i=Math.max(0,i-1);open()};
+ $('#vt').onclick=e=>{v=v===1?1.5:v===1.5?.7:1;e.target.textContent=String(v).replace('.',',')+'×'};
+ stop=()=>clearTimeout(to);pl();open();
+}
+
+/* ---- animations ---- */
+const cx=(c)=>{const k=Math.min(3,devicePixelRatio||1)*Math.max(1,c.clientWidth/360);c.width=360*k;c.height=230*k;const x=c.getContext('2d');x.scale(k,k);return x};
+const dess=(x,a,t,v)=>{x.fillStyle='#fff';x.fillRect(0,0,360,230);a.f(G(x),t,v)};
+const vig=a=>`<a href="#a-${a.id}"><canvas data-v="${a.id}" width="360" height="230"></canvas>${L(a.ar,a.fr)}<small class="fr" lang="fr">${BUT[a.id]}</small></a>`;
+const sim=p=>`<a class="sim" href="https://phet.colorado.edu/fr/simulations/${p[0]}" target="_blank" rel="noopener"><i>PhET</i><div class="fr" lang="fr"><b>${p[1]}</b><span>${p[4]}</span></div></a>`;
+const vignettes=()=>app.querySelectorAll('canvas[data-v]').forEach(c=>{const a=ANIM.find(a=>a.id===c.dataset.v);dess(cx(c),a,a.d*.62,a.v&&a.v[4])});
+let stop=()=>{};
+let am='';
+function animations(){
+ const ok=l=>l.some(i=>ch(i)&&ch(i).n===S.n),A=ANIM.filter(a=>ok(a.ch)),P=PHET.filter(p=>ok(p[3])),ms=Object.keys(MAT).filter(m=>A.some(a=>a.m===m)||P.some(p=>p[2]===m));if(!ms.includes(am))am='';
+ app.innerHTML=`<div class="w"><div class="top"><h1>${L('رسوم ومحاكيات','Animations et simulations')}</h1><p>${L('اختر القسم والمادة، واقرأ هدف كل رسم قبل فتحه.','Choisissez la classe et la matière ; l\'objectif est écrit sous chaque titre.')}</p></div>${nivs()}
+ <div class="puce">${['',...ms].map(m=>`<button data-m="${m}" aria-pressed="${m===am}">${m?mt(m):L('الكل','Tout')}</button>`).join('')}</div>
+ ${ms.filter(m=>!am||m===am).map(m=>{const a=A.filter(a=>a.m===m),p=P.filter(p=>p[2]===m);return `<h2 class="vu">${mt(m)}</h2>${a.length?`<div class="ag">${a.map(vig).join('')}</div>`:''}${p.length?`<h3 class="ph">${L('محاكيات تفاعلية (تحتاج إلى الإنترنت)','Simulations interactives (avec Internet)')}</h3>${p.map(sim).join('')}`:''}`}).join('')}
+ <p class="src" dir="ltr">PhET Interactive Simulations, University of Colorado Boulder, <a href="https://phet.colorado.edu/fr/" target="_blank" rel="noopener">phet.colorado.edu</a></p></div>`;
+ bindNiv(animations);app.querySelectorAll('.puce button').forEach(b=>b.onclick=()=>{am=b.dataset.m;animations()});vignettes();
+}
+function animation(a){
+ let t=0,v=a.v?a.v[4]:0,on=true,last=performance.now(),id=0,k=-1;
+ app.innerHTML=`<div class="w"><div class="top"><a href="#animations">${L('الرسوم المتحركة','Animations')}</a><h1>${L(a.ar,a.fr)}</h1></div>
+ <div class="scn"><canvas id="cv" role="img" aria-label="${esc(a.fr)}"></canvas><div class="ctl" dir="ltr"><button id="pl"></button><input type="range" id="tp" min="0" max="${a.d}" step="0.05" value="0" aria-label="${L('الزمن','Temps')}"></div><div class="cap fr" lang="fr" id="ca" aria-live="polite"></div></div>
+ ${a.v?`<label class="cur">${L(a.v[1],a.v[0])} : <output id="vo"></output><input dir="ltr" type="range" id="vv" min="${a.v[2]}" max="${a.v[3]}" value="${v}"></label>`:''}
+ <div class="fr but" lang="fr"><b>Objectif.</b> ${BUT[a.id]}</div><div class="real fr" lang="fr"><b>Dans la vie réelle.</b> ${a.w[0]}</div>
+ <ul class="list">${a.ch.map(ch).filter(Boolean).map(c=>`<li><a href="#${c.id}"><div><b>${nom(c)}</b><span dir="ltr">${c.n}</span></div><span class="note z">${L('الدرس','Cours')}</span></a></li>`).join('')}</ul></div>`;
+ const x=cx($('#cv')),pl=()=>$('#pl').textContent=on?'❚❚':t>=a.d?'↻':'▶';$('#pl').setAttribute('aria-label',L('تشغيل أو إيقاف','Lecture ou pause'));
+ const D=()=>{dess(x,a,t,v);$('#tp').value=t;let n=0;a.c.forEach((c,i)=>{if(t>=c[0])n=i});if(n!==k){k=n;$('#ca').textContent=a.c[n][1]}if(a.v)$('#vo').textContent=v+a.v[5]};
+ const run=n=>{const d=Math.max(0,Math.min(.1,(n-last)/1000));last=n;if(on){t=Math.min(a.d,t+d);if(t>=a.d)on=false;D();pl()}id=requestAnimationFrame(run)};
+ $('#pl').onclick=()=>{if(t>=a.d)t=0;on=!on;pl();D()};$('#tp').oninput=e=>{t=+e.target.value;on=false;pl();D()};if(a.v)$('#vv').oninput=e=>{v=+e.target.value;D()};
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){on=false}
+ D();pl();id=requestAnimationFrame(run);stop=()=>cancelAnimationFrame(id);
+}
+
+/* ---- vidéos ---- */
+const vcar=v=>`<a class="vc" href="#v-${v.f}"><span><img src="prof.jpg" alt="" loading="lazy"><i>▶</i><em dir="ltr">${v.t}</em></span><div><b>${L(v.ar,v.fr)}</b><small>${mt(ch(v.ch).m)} · <bdi>${v.n}</bdi>${v.v?' · '+L('بصوت الأستاذ','voix du professeur'):''}</small></div></a>`;
+function videos(){const l=VIDEOS.filter(v=>v.n===S.n);
+ app.innerHTML=`<div class="w"><div class="top"><h1>${L('فيديوهات الشرح','Vidéos de cours')}</h1><p>${L('الشرح مكتوب بالفرنسية في أسفل الفيديو. تحتاج إلى الإنترنت.','Le commentaire est écrit en bas de la vidéo. Connexion nécessaire.')}</p></div>${nivs()}${l.length?`<div class="vl">${l.map(vcar).join('')}</div>`:`<p>${L('لا يوجد فيديو لهذا القسم بعد.','Pas encore de vidéo pour cette classe.')}</p>`}</div>`;bindNiv(videos)}
+function video(v){const c=ch(v.ch);S.n=v.n;save();
+ app.innerHTML=`<div class="w"><div class="top"><a href="#videos">${L('الفيديوهات','Vidéos')}</a><h1>${L(v.ar,v.fr)}</h1></div><video class="vd" src="${v.f}.mp4" poster="prof.jpg" controls playsinline preload="metadata"></video><div class="msg r" id="ve" aria-live="polite"></div>
+ <div class="row"><a class="btn" href="#${c.id}-qcm">${L('ابدأ الأسئلة','Faire le QCM')}</a><a class="btn s" href="#${c.id}">${L('ملخص الدرس','Lire le résumé')}</a><a class="btn s" href="${v.f}.mp4" download>${L('حفظ الفيديو','Enregistrer la vidéo')}</a></div>
+ ${VIDEOS.filter(x=>x.n===v.n&&x!==v).length?`<h2 class="vu">${L('فيديوهات أخرى','Autres vidéos')}</h2><div class="vl">${VIDEOS.filter(x=>x.n===v.n&&x!==v).map(vcar).join('')}</div>`:''}</div>`;
+ $('.vd').onerror=()=>{const m=$('#ve');if(m)m.textContent=L('تعذر تشغيل الفيديو. تحقق من الإنترنت.','Lecture impossible. Vérifiez la connexion.')}}
+
+/* ---- livres payants : fichiers chiffrés (AES-256), ouverts par un code ---- */
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),un64=u=>btoa(String.fromCharCode(...u));
+async function activer(code){
+ const c=code.toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length<10)return[];
+ const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveBits']);
+ const u=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:b64(CLES.sel),iterations:CLES.iter},k,512));
+ const id=[...u.slice(0,16)].map(x=>x.toString(16).padStart(2,'0')).join(''),kek=await crypto.subtle.importKey('raw',u.slice(32,64),'AES-GCM',false,['decrypt']),r=[];
+ for(const l of LIVRES){const e=(CLES.livres[l.id]||{})[id];if(!e)continue;const d=b64(e);S.cle[l.id]=un64(new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},kek,d.slice(12))));r.push(l)}
+ save();return r;
+}
+async function ouvrir(l,z){
+ z.innerHTML=`<span class="msg">${L('جارٍ فتح الكتاب…','Ouverture du livre…')}</span>`;
+ try{const r=await fetch(l.id+'.bin');if(!r.ok)throw 0;const tot=+r.headers.get('Content-Length')||0,rd=r.body.getReader(),P=[];let n=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;P.push(value);n+=value.length;z.firstChild.textContent=L('تحميل','Chargement')+' '+(n/1e6).toFixed(1)+(tot?' / '+(tot/1e6).toFixed(1):'')+' Mo'}
+  const d=new Uint8Array(await new Blob(P).arrayBuffer()),k=await crypto.subtle.importKey('raw',b64(S.cle[l.id]),'AES-GCM',false,['decrypt']);
+  const u=URL.createObjectURL(new Blob([await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12))],{type:'application/pdf'}));
+  z.innerHTML=`<a class="btn" target="_blank" rel="noopener" href="${u}">${L('اقرأ الكتاب','Lire le livre')}</a><a class="btn s" href="${u}" download="Leouin ${l.id.toUpperCase()}.pdf">${L('حفظ في الهاتف','Enregistrer')}</a>`;
+ }catch(e){z.innerHTML=`<span class="msg r">${L('تعذر فتح الكتاب. تحقق من الإنترنت ثم أعد المحاولة.','Ouverture impossible. Vérifiez la connexion puis réessayez.')}</span>`}
+}
+const tarif=(t,l)=>TARIFS[t][l.n==='7D'?'bac':'general'],mru=p=>L(`${p} أوقية قديمة`,`${p} ouguiyas anciennes`)+` <small>(${p/10} ${L('جديدة','MRU')})</small>`;
+const lien=t=>`https://wa.me/${WHATSAPP}?text=`+encodeURIComponent(t+(S.nom?` — ${S.nom}`:''));
+const wa=l=>lien(L('السلام عليكم أستاذ، دفعت ثمن نسخة PDF: ','Bonjour Professeur, j\'ai payé la version PDF : ')+L(l.ar,l.fr)+` (${tarif('pdf',l)} = ${tarif('pdf',l)/10} MRU)`+L('. هذه صورة الإيصال','. Voici le reçu'));
+const wp=l=>lien(L('السلام عليكم أستاذ، أريد النسخة الورقية: ','Bonjour Professeur, je souhaite le livre imprimé : ')+L(l.ar,l.fr)+` (${tarif('papier',l)} = ${tarif('papier',l)/10} MRU)`);
+const prix=l=>`<ul class="px2"><li><b>${L('نسخة PDF','PDF')}</b><span>${mru(tarif('pdf',l))}</span></li><li><b>${L('نسخة ورقية','Livre imprimé')}</b><span>${mru(tarif('papier',l))}</span></li></ul>`;
+/* comment payer : application, numéro, puis reçu par WhatsApp */
+const payer=l=>`<ol class="etp"><li>${L('حوّل','Envoyez')} <b>${l?mru(tarif('pdf',l)):L('ثمن الكتاب','le prix du livre')}</b> ${L('عبر أحد هذه التطبيقات:','avec l\'une de ces applications :')}<span class="apps">${PAIEMENT.apps.map(a=>`<i>${L(a[1],a[0])}</i>`).join('')}</span></li><li>${L('إلى الرقم','Au numéro')} <b dir="ltr" class="num">${TELEPHONE}</b> <button type="button" class="cp">${L('نسخ الرقم','Copier')}</button></li><li>${L('أرسل صورة الإيصال عبر واتساب إلى نفس الرقم.','Envoyez la photo du reçu par WhatsApp au même numéro.')}</li><li>${L('بعد التحقق من الدفع: نسخة PDF تصلك برمز التفعيل، والنسخة الورقية تتفق مع الأستاذ على استلامها.','Après vérification : pour le PDF, vous recevez le code d\'activation ; pour le livre imprimé, la remise se fixe avec le professeur.')}</li></ol>`;
+document.addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;const t=TELEPHONE.replace(/\s/g,'');let ok=0;try{await navigator.clipboard.writeText(t);ok=1}catch(x){const i=document.createElement('input');i.value=t;document.body.append(i);i.select();try{ok=document.execCommand('copy')}catch(y){}i.remove()}b.textContent=ok?L('تم النسخ','Copié'):t});
+/* lecture gratuite des premières pages, puis demande de paiement */
+let urls=[];
+async function lire(l){
+ app.innerHTML=`<div class="w"><div class="top"><a href="#livres">${L('كتب لعوين','Livres Leouin')}</a><h1>${L(l.ar,l.fr)}</h1><p>${L('أول 15 صفحة مجانًا. المس الصفحة لتكبيرها.','Les 15 premières pages sont gratuites. Touchez une page pour l\'agrandir.')}</p></div></div><div id="pp" class="pages" dir="ltr"><p class="w" id="pm">${L('جارٍ التحميل…','Chargement…')}</p></div>`;
+ try{const q=await fetch(`extrait-${l.id}.bin`);if(!q.ok)throw 0;const b=await q.arrayBuffer(),n=new DataView(b).getUint32(0,true),T=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n)));let o=4+n;
+  if(location.hash!=='#lire-'+l.id)return;
+  urls=T.map(t=>{const u=URL.createObjectURL(new Blob([b.slice(o,o+t)],{type:'image/webp'}));o+=t;return u});
+  $('#pp').innerHTML=urls.map((u,i)=>`<div class="pg"><button aria-label="${L('تكبير الصفحة','Agrandir la page')} ${i+1}"><img src="${u}" width="1158" height="1637" loading="lazy" alt="Page ${i+1}"></button></div><p class="pn">${i+1} / ${l.pages}</p>`).join('')+
+  `<div class="w"><section class="pay" dir="${L('rtl','ltr')}"><h2>${S.cle[l.id]?L('هذا الكتاب مفعّل عندك','Ce livre est activé'):L('انتهت الصفحات المجانية','Fin des pages gratuites')}</h2>${S.cle[l.id]?`<a class="btn" href="#livres">${L('افتح الكتاب كاملًا','Ouvrir le livre complet')}</a>`:`<p>${L(`بقيت ${l.pages-T.length} صفحة. ادفع ثمن الكتاب لتقرأه كاملًا وتحفظه في هاتفك.`,`Il reste ${l.pages-T.length} pages. Payez le livre pour le lire en entier et le garder sur votre téléphone.`)}</p>${prix(l)}${payer(l)}<div class="row"><a class="btn" href="${wa(l)}" target="_blank" rel="noopener">${L('أرسل الإيصال عبر واتساب','Envoyer le reçu (WhatsApp)')}</a><a class="btn s" href="${wp(l)}" target="_blank" rel="noopener">${L('أطلب النسخة الورقية','Commander le livre imprimé')}</a><a class="btn s" href="#livres">${L('لدي رمز التفعيل','J\'ai déjà un code')}</a></div>`}</section></div>`;
+  $('#pp').onclick=e=>{const g=e.target.closest('.pg');if(!g)return;const z=g.classList.toggle('z');if(z)g.scrollLeft=g.scrollWidth*(e.offsetX/g.clientWidth)-g.clientWidth/2};
+ }catch(e){const m=$('#pm');if(m)m.innerHTML=`<span class="msg r">${L('تعذر التحميل. تحقق من الإنترنت ثم أعد المحاولة.','Chargement impossible. Vérifiez la connexion puis réessayez.')}</span>`}
+}
+function livres(){
+ app.innerHTML=`<div class="w"><div class="top"><h1>${L('كتب لعوين','Livres Leouin')}</h1><p>${L('اقرأ 15 صفحة مجانًا من كل كتاب. لقراءته كاملًا، ادفع ثمنه للأستاذ ثم أدخل الرمز الذي يرسله إليك.','Lisez gratuitement 15 pages de chaque livre. Pour le lire en entier, payez-le au professeur, puis saisissez le code reçu.')}</p></div>
+ <form class="fm" id="fc"><label>${L('رمز التفعيل','Code d\'activation')}<input id="co" dir="ltr" autocomplete="off" autocapitalize="characters" placeholder="LEO-XXXX-XXXX-XX" required></label><button>${L('تفعيل','Activer')}</button><div class="msg" id="mc" aria-live="polite"></div></form>
+ <section class="pay"><h2>${L('كيف أدفع؟','Comment payer ?')}</h2><div class="tb pt"><table><tr><th></th><th>PDF</th><th>${L('ورقي','Imprimé')}</th></tr>${[['general',L('الإعدادية والثانوية','Collège et secondaire')],['bac',L('الباكلوريا','Baccalauréat')]].map(x=>`<tr><td>${x[1]}</td><td>${mru(TARIFS.pdf[x[0]])}</td><td>${mru(TARIFS.papier[x[0]])}</td></tr>`).join('')}</table></div>${payer()}</section>
+ ${LIVRES.slice().sort((a,b)=>(b.n===S.n)-(a.n===S.n)).map(l=>`<div class="liv"><img src="couv-${l.id}.jpg" alt=""><div><h2>${L(l.ar,l.fr)}</h2><p>${L(`${l.pages} صفحة · دروس وتطبيقات وتمارين محلولة`,`${l.pages} pages · cours, applications, exercices corrigés`)}</p>${S.cle[l.id]?`<div class="row" id="o-${l.id}"><button data-o="${l.id}">${L('افتح الكتاب','Ouvrir le livre')}</button></div>`:`${prix(l)}<div class="row"><a class="btn" href="#lire-${l.id}">${L('اقرأ 15 صفحة مجانًا','Lire 15 pages gratuites')}</a><a class="btn s" href="${wa(l)}" target="_blank" rel="noopener">${L('أرسل إيصال PDF','Reçu du PDF')}</a><a class="btn s" href="${wp(l)}" target="_blank" rel="noopener">${L('أطلب النسخة الورقية','Livre imprimé')}</a></div>`}</div></div>`).join('')}</div>`;
+ $('#fc').onsubmit=async e=>{e.preventDefault();const m=$('#mc');m.className='msg';m.textContent=L('جارٍ التحقق…','Vérification…');let r=[];try{r=await activer($('#co').value)}catch(x){}
+  if(r.length){livres();$('#mc').className='msg g';$('#mc').textContent=L('تم التفعيل: ','Activé : ')+r.map(l=>L(l.ar,l.fr)).join(L('، ',', '))}else{m.className='msg r';m.textContent=L('الرمز غير صحيح. تحقق من الحروف والأرقام.','Code incorrect. Vérifiez les lettres et les chiffres.')}};
+ app.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>ouvrir(LIVRES.find(l=>l.id===b.dataset.o),$('#o-'+b.dataset.o)));
+}
+function compte(){
+ const n=Object.entries(S.note).filter(([k])=>ch(k)),my=n.length?n.reduce((a,x)=>a+x[1],0)/n.length:0;
+ app.innerHTML=`<div class="w"><div class="top"><h1>${L('حسابي','Mon compte')}</h1></div>
+ <form class="fm" id="fu"><label>${L('الاسم','Nom')}<input id="un" maxlength="40" autocomplete="name" value="${esc(S.nom)}"></label><label>${L('المدرسة','École')}<input id="ue" maxlength="60" value="${esc(S.ecole)}"></label><label>${L('القسم','Classe')}<select id="uc">${NIV.map(x=>`<option ${x===S.n?'selected':''}>${x}</option>`).join('')}</select></label><button>${L('حفظ','Enregistrer')}</button><div class="msg g" id="mu" aria-live="polite"></div></form>
+ <p>${L('حسابك محفوظ في هذا الهاتف فقط. إذا غيّرت الهاتف، أدخل رمز الكتاب من جديد.','Le compte est enregistré sur ce téléphone seulement. Sur un autre téléphone, saisissez de nouveau le code du livre.')}</p>
+ <div class="row"><b>${L('الفصول المنجزة','Chapitres faits')} : ${n.length}</b>${n.length?`<b>${L('المعدل','Moyenne')} : <span dir="ltr">${nf(my.toFixed(1))}/20</span></b>`:''}</div>
+ <h2>${L('كتبي','Mes livres')}</h2><p>${LIVRES.filter(l=>S.cle[l.id]).map(l=>L(l.ar,l.fr)).join('<br>')||L('لا يوجد كتاب مفعّل بعد.','Aucun livre activé.')}</p><div class="row"><a class="btn s" href="#livres">${L('كتب لعوين','Livres Leouin')}</a><a class="btn s" href="#installer">${L('تثبيت التطبيق','Installer l\'application')}</a></div></div>`;
+ $('#fu').onsubmit=e=>{e.preventDefault();S.nom=$('#un').value.trim();S.ecole=$('#ue').value.trim();S.n=$('#uc').value;save();tete();$('#mu').textContent=L('تم الحفظ.','Enregistré.')};
+}
+const jours=()=>L(['الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد'],['Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi','Dimanche']);
+function planning(){
+ const J=jours(),sel=S.plan.slice().sort((a,b)=>a.h.localeCompare(b.h)),fait=S.plan.filter(p=>p.ok).length;
+ const lab=p=>p.t?esc(p.t):(ch(p.c)?`<a href="#${p.c}">${nom(ch(p.c))}</a>`:'');
+ app.innerHTML=`<div class="w"><div class="top"><h1>${L('جدول المراجعة','Planning de révision')}</h1><p>${S.plan.length?L(`أنجزت ${fait} من ${S.plan.length} هذا الأسبوع`,`${fait} sur ${S.plan.length} faits cette semaine`):L('أضف حصصك، أو ابدأ بجدول مقترح ثم عدّله.','Ajoutez vos séances, ou partez d\'une proposition.')}</p></div>
+ <form class="pf" id="pf"><label>${L('اليوم','Jour')}<select id="pj">${J.map((j,i)=>`<option value="${i}">${j}</option>`).join('')}</select></label><label>${L('الساعة','Heure')}<input type="time" id="ph" value="17:00" required></label>
+ <label class="x">${L('الفصل','Chapitre')} (${S.n})<select id="pc">${mats(S.n).map(m=>`<optgroup label="${mt(m)}">${liste(S.n,m).map(c=>`<option value="${c.id}">${nom(c)}</option>`).join('')}</optgroup>`).join('')}</select></label>
+ <label class="x">${L('أو نشاط آخر (حصة في المدرسة، مادة أخرى…)','Ou une autre activité (cours à l\'école, autre matière…)')}<input id="pt" maxlength="60"></label><button class="x">${L('أضف إلى الجدول','Ajouter')}</button></form>
+ ${J.map((j,i)=>{const l=sel.filter(p=>p.j===i);return l.length?`<div class="day"><h2>${j}</h2>${l.map(p=>`<div class="it ${p.ok?'d':''}"><input type="checkbox" data-id="${p.id}" ${p.ok?'checked':''} aria-label="${L('تم','Fait')}"><b dir="ltr">${esc(p.h)}</b><span>${lab(p)}</span><button data-x="${p.id}" aria-label="${L('حذف','Supprimer')}">×</button></div>`).join('')}</div>`:''}).join('')}
+ <div class="row">${S.plan.length?`<button class="s" id="nw">${L('أسبوع جديد : إلغاء علامات الإنجاز','Nouvelle semaine : tout décocher')}</button>`:`<button class="s" id="sg">${L('اقترح عليّ جدولًا','Proposer un planning')}</button>`}</div></div>`;
+ const id=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ $('#pf').onsubmit=e=>{e.preventDefault();const j=+$('#pj').value;S.plan.push({id:id(),j,h:$('#ph').value,c:$('#pc').value,t:$('#pt').value.trim(),ok:false});save();planning();$('#pj').value=j};
+ app.querySelectorAll('.it input').forEach(b=>b.onchange=()=>{S.plan.find(p=>p.id===b.dataset.id).ok=b.checked;save();planning()});
+ app.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{S.plan=S.plan.filter(p=>p.id!==b.dataset.x);save();planning()});
+ if($('#nw'))$('#nw').onclick=()=>{S.plan.forEach(p=>p.ok=false);save();planning()};
+ if($('#sg'))$('#sg').onclick=()=>{const f=m=>liste(S.n,m).sort((a,b)=>(S.note[a.id]||0)-(S.note[b.id]||0)),a=f('math'),b=f('pc');
+  [[0,'18:00',a[0]],[1,'18:00',b[0]],[2,'18:00',a[1]],[3,'18:00',b[1]],[5,'10:00',a[2]],[5,'17:00',b[2]]].forEach(([j,h,c])=>S.plan.push({id:id(),j,h,c:c.id,t:'',ok:false}));save();planning()};
+}
+let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(location.hash==='#installer')installer()});
+function installer(){
+ app.innerHTML=`<div class="w ins"><div class="top"><h1>${L('تثبيت التطبيق','Installer l\'application')}</h1><p>${L('بعد التثبيت يعمل بدون إنترنت.','Une fois installée, elle fonctionne sans Internet.')}</p></div>
+ ${matchMedia('(display-mode: standalone)').matches?`<p class="g">${L('التطبيق مثبّت على هاتفك.','L\'application est installée.')}</p>`:dp?`<div class="row"><button id="in">${L('ثبّت لعوين الآن','Installer Leouin')}</button></div>`:''}
+ <section><h2 dir="ltr" style="text-align:start">Android (Chrome)</h2><ol class="steps">${L(['افتح الرابط في Chrome.','اضغط على النقاط الثلاث ⋮ في الأعلى.','اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».'],['Ouvrir le lien dans Chrome.','Toucher le menu ⋮ en haut.','Choisir « Installer l\'application » ou « Ajouter à l\'écran d\'accueil ».']).map(x=>`<li>${x}</li>`).join('')}</ol></section>
+ <section><h2 dir="ltr" style="text-align:start">iPhone (Safari)</h2><ol class="steps">${L(['افتح الرابط في Safari.','اضغط على زر المشاركة.','اختر «إضافة إلى الشاشة الرئيسية».'],['Ouvrir le lien dans Safari.','Toucher le bouton Partager.','Choisir « Sur l\'écran d\'accueil ».']).map(x=>`<li>${x}</li>`).join('')}</ol></section></div>`;
+ if($('#in'))$('#in').onclick=()=>{dp.prompt();dp=null};
+}
+/* ---- navigation ---- */
+function tete(){
+ document.documentElement.lang=S.lang;document.documentElement.dir=L('rtl','ltr');
+ $('#lg').textContent=L('Français','العربية');$('#lg').lang=L('fr','ar');
+ $('#cp').textContent=S.nom?[...S.nom][0].toUpperCase():L('حسابي','Compte');$('#cp').setAttribute('aria-label',L('حسابي','Mon compte'));
+}
+function go(){
+ stop();stop=()=>{};TM=[];urls.forEach(u=>URL.revokeObjectURL(u));urls=[];const h=location.hash.slice(1)||'accueil',m=h.match(/^(.*?)(-qcm|-exos)?$/),x=h.split('-');let tab='cours';
+ const P={planning,installer,livres,animations,videos,compte,cours};tete();
+ if(P[h]){P[h]();tab=h}
+ else if(x[0]==='s'&&MAT[x[1]])matiere(x[1]);
+ else if(x[0]==='a'&&ANIM.find(a=>a.id===x[1])){animation(ANIM.find(a=>a.id===x[1]));tab='animations'}
+ else if(x[0]==='v'&&VIDEOS.find(v=>v.f===h.slice(2))){video(VIDEOS.find(v=>v.f===h.slice(2)));tab='videos'}
+ else if(x[0]==='lire'&&LIVRES.find(l=>l.id===x[1])){lire(LIVRES.find(l=>l.id===x[1]));tab='livres'}
+ else if(x[0]==='c'&&ch(h.slice(2)))coursAnime(ch(h.slice(2)));
+ else if(x[0]==='mix'&&liste(x[1],x[2]).length){app.innerHTML=`<div class="w"><div class="top"><a href="#s-${x[2]}">${mt(x[2])} <span dir="ltr">${x[1]}</span></a><h1>${L('اختبار شامل','QCM général')}</h1></div><div id="z"></div></div>`;qcm($('#z'),h,tirage(x[1],x[2]))}
+ else if(ch(m[1]))chapitre(ch(m[1]),m[2]||'');
+ else{accueil();tab='accueil'}
+ $('#nav').innerHTML=[['accueil','الرئيسية','Accueil'],['cours','الدروس','Cours'],['videos','فيديو','Vidéos'],['animations','رسوم','Anim.'],['livres','الكتب','Livres'],['planning','الجدول','Planning']].map(x=>`<a href="#${x[0]}" ${x[0]===tab?'aria-current="page"':''}>${L(x[1],x[2])}</a>`).join('');
+ scrollTo(0,0);
+}
+$('#lg').onclick=()=>{S.lang=L('fr','ar');save();go()};
+addEventListener('hashchange',go);go();
+setInterval(()=>{tick();chrono()},500);
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body>
+</html>
