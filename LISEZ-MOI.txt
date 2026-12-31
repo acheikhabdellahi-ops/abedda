@@ -16,3 +16,4 @@ LEOUIN لعوين — نشر التطبيق على GitHub
 - animations.js و animations2.js و simulations.js : الرسوم المتحركة وروابط محاكيات PhET.
 لا تغيّر livres.js ولا الملفات .bin : هي الكتب المشفرة ومفاتيحها.
 لا ترفع أبدًا ملف «Codes livres Leouin.xlsx» : فيه رموز التفعيل.
+.
