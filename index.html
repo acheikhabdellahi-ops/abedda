@@ -79,7 +79,7 @@ figure text{font:italic 15px Georgia,serif;fill:var(--ink)}
 .ins section{border-top:2px solid var(--l);padding:16px 0}.ins h2{font-size:20px}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:auto}}
 .hd{display:flex;gap:8px;align-items:center}.hd button{padding:4px 12px;min-height:44px}.hd a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 8px;border-radius:22px;background:var(--n);color:#fff;text-decoration:none;font-weight:700}
-.niv{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0}.niv button{background:#fff;color:var(--n);border:2px solid var(--l);font-size:17px;padding:8px 0;direction:ltr}.niv button[aria-pressed=true]{background:var(--n);color:#fff;border-color:var(--n)}
+.niv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:18px 0}.niv button{background:#fff;color:var(--n);border:2px solid var(--l);font-size:17px;padding:8px 0;direction:ltr}.niv button[aria-pressed=true]{background:var(--n);color:#fff;border-color:var(--n)}
 .sub{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.sub a:nth-child(4n+2),.sub a:nth-child(4n+3){background:var(--n)}.sub a:nth-child(4n+4){background:var(--b)}.sub a{padding:18px 14px}.sub b{font-size:clamp(17px,4.9vw,21px)}
 .pro{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 24px}.pro a{border:2px solid var(--b);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink)}.pro b{display:block;color:var(--b);font-size:18px}
 canvas{display:block;width:100%;height:auto;background:#fff;border-radius:14px 14px 0 0}.scn{border:2px solid var(--n);border-radius:16px;overflow:hidden}.cap{background:var(--n);color:#fff;padding:12px 14px;min-height:88px}
@@ -141,12 +141,14 @@ pre{background:#f1f4f8;border-inline-start:4px solid var(--b);border-radius:8px;
 <script src="cahier-i2.js"></script>
 <script src="cahier-t3.js"></script>
 <script src="cahier-i3.js"></script>
+<script src="cahier-m1.js"></script><script src="cahier-m2.js"></script><script src="cahier-m5.js"></script><script src="cahier-m6.js"></script>
 <script src="plus-1as.js"></script><script src="plus-2as.js"></script><script src="plus-3as.js"></script><script src="plus-4as.js"></script><script src="plus-7d.js"></script>
-<script src="animations.js"></script><script src="animations2.js"></script>
+<script src="animations.js"></script><script src="animations2.js"></script><script src="animations3.js"></script>
 <script src="simulations.js"></script>
 <script src="figures.js"></script>
 <script src="resumes.js"></script>
 <script src="livres.js"></script>
+<script src="livres2.js"></script>
 <script src="videos.js"></script>
 <script>
 {
@@ -158,20 +160,21 @@ try{S=Object.assign(S,JSON.parse(localStorage.getItem('leouin')||'{}'))}catch(e)
 const save=()=>{try{localStorage.setItem('leouin',JSON.stringify(S))}catch(e){}};
 /* ---- formules ---- */
 const T=s=>{const a=s.split('$');return a.map((p,i)=>{if(!(i%2))return i?p.replace(/^[.,;)]+/,''):p;
- const f='<span class="m">'+katex.renderToString(p,{throwOnError:false,output:'html',strict:'ignore'})+'</span>',c=(a[i+1]||'').match(/^[.,;)]+/);return c?`<span class="nw">${f}${c[0]}</span>`:f}).join('')};
+ const f=katex.renderToString(p,{throwOnError:false,output:'html',strict:'ignore'}),c=(a[i+1]||'').match(/^[.,;)]+/);return `<span class="m">${f}${c?c[0]:''}</span>`}).join('')};
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const L=(a,f)=>S.lang==='fr'?f:a;
-const NIV=['1AS','2AS','3AS','4AS','7D'],MAT={math:['الرياضيات','Mathématiques'],pc:['الفيزياء والكيمياء','Physique-Chimie'],tec:['التكنولوجيا','Technologie'],inf:['المعلوماتية','Informatique']};
+const NIV=['1AS','2AS','3AS','4AS','5C/D','6C/D','7D'],MAT={math:['الرياضيات','Mathématiques'],pc:['الفيزياء والكيمياء','Physique-Chimie'],tec:['التكنولوجيا','Technologie'],inf:['المعلوماتية','Informatique']};
 const mt=m=>L(...MAT[m]),nom=c=>L(c.ar,c.fr),liste=(n,m)=>CONTENU.filter(c=>c.n===n&&(!m||c.m===m)),mats=n=>Object.keys(MAT).filter(m=>liste(n,m).length);
 /* chaque réponse commence à la ligne, numéro en gras */
 const PH=l=>l.map(x=>'<p>'+T(x).replace(/^((?:[a-h]|\d)\))/,'<b>$1</b>')+'</p>').join('');
 /* blocs des cahiers : paragraphes, tableaux, programmes, figures, encadrés */
 const im=i=>{if(!IMG[i])return `<span class="im" data-i="${i}"></span>`;const[w,h,d]=IMG[i];return `<img src="data:image/webp;base64,${d}" width="${w}" height="${h}" style="max-width:min(100%,${Math.round(w/1.7)}px)" alt="">`};
-const BL=l=>l.map(b=>{const k=b[0],x=b[1];
+const Tx=x=>typeof x==='string'&&x.includes('$')?T(x):x;
+const BL=l=>l.map(b=>{const k=b[0],x=Tx(b[1]);
  if(k==='p')return '<p>'+x.replace(/^(▶|(?:[a-h]|\d)\))\s*/,(m,a)=>a==='▶'?'<i class="tr">▸</i>':`<b class="nu">${a}</b> `)+'</p>';
  if(k==='h')return `<h3 class="st">${x}</h3>`;
  if(k==='C')return `<pre>${x}</pre>`;
- if(k==='T'){const e=x[0].some(c=>c),n=Math.max(...x.map(r=>r.length));return `<div class="tb"><table class="c${n}">${x.map((r,i)=>'<tr>'+r.map(c=>i||!e?`<td>${c}</td>`:`<th>${c}</th>`).join('')+'</tr>').join('')}</table></div>`}
+ if(k==='T'){const e=x[0].some(c=>c),n=Math.max(...x.map(r=>r.length));return `<div class="tb"><table class="c${n}">${x.map((r,i)=>'<tr>'+r.map(c=>i||!e?`<td>${Tx(c)}</td>`:`<th>${Tx(c)}</th>`).join('')+'</tr>').join('')}</table></div>`}
  if(k==='I')return x.length>1?`<div class="tui${b[2]>172?' g':''}">${x.map(im).join('')}</div>`:`<div class="gd${b[2]>300?' l':''}">${im(x[0])}</div>`;
  if(k==='E')return `<div class="bk E"><b>Application</b>${BL(x)}<div>${BL(b[2])}</div></div>`;
  return `<div class="bk ${k}">${k==='F'?'':`<b>${{A:'Attention',P:x}[k]||NB[k]}</b>`}${x&&k!=='P'?`<h3>${x}</h3>`:''}${BL(b[2])}</div>`}).join('');
@@ -243,7 +246,7 @@ function cours(){app.innerHTML=`<div class="cd"><div class="w" id="cd"></div></d
 const NB={D:'Définition',P:'Propriété',F:'À retenir',M:'Méthode',E:'Exemple',A:'Attention'};
 const ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
 function resume(c){
- if(LEC[c.id]){let n=0;return LEC[c.id].map(b=>b[0]==='§'?`<h2><i>${ROM[n++]||n}</i>${b[1]}</h2>`:BL([b])).join('')}
+ if(LEC[c.id]){let n=0;return LEC[c.id].map(b=>b[0]==='§'?`<h2><i>${ROM[n++]||n}</i><span>${Tx(b[1])}</span></h2>`:BL([b])).join('')}
  const R=RES[c.id];let n=0,o='';
  if(!R){c.resume.forEach(b=>{o+=typeof b==='string'?fig(b.slice(4)):`<h2><i>${ROM[n++]}</i>${T(b[0])}</h2><div class="bk P"><ul>${b[1].map(l=>`<li>${T(l)}</li>`).join('')}</ul></div>`});if(!PLUS[c.id])return o;o+=`<h2><i>${ROM[n++]}</i>Méthode et exemple</h2>`}
  (R?[].concat(R).map(k=>Z[k]||k).join('\n'):PLUS[c.id]).split('\n').forEach(l=>{
@@ -259,7 +262,7 @@ function resume(c){
 }
 function chapitre(c,t){
  S.n=c.n;save();
- const tb=[['','ملخص','Résumé'],['-qcm','أسئلة','QCM'],['-exos','تمارين','Exercices']],an=ANIM.filter(a=>a.ch.includes(c.id)),ph=PHET.filter(p=>p[3].includes(c.id)),vs=VIDEOS.filter(v=>v.ch===c.id);
+ const tb=[['','ملخص','Résumé'],['-qcm','أسئلة','QCM'],['-exos','تمارين','Exercices']],an=ANIM.filter(a=>a.ch.includes(c.id)).sort((a,b)=>(b.ch[0]===c.id)-(a.ch[0]===c.id)),ph=PHET.filter(p=>p[3].includes(c.id)),vs=VIDEOS.filter(v=>v.ch===c.id);
  app.innerHTML=`<div class="chb"><div class="w"><b>${liste(c.n,c.m).indexOf(c)+1}</b><div><a href="#s-${c.m}">${mt(c.m)} <span dir="ltr">${c.n}</span></a><h1>${nom(c)}</h1>${S.lang==='ar'?`<p dir="ltr">${c.fr}</p>`:''}</div></div></div><div class="w">
  <div class="tabs">${tb.map(x=>`<a href="#${c.id+x[0]}" ${x[0]===t?'aria-current="page"':''}>${L(x[1],x[2])}</a>`).join('')}</div><div id="z"></div></div>`;
  if(t==='-qcm')qcm($('#z'),c.id,c.qcm);
