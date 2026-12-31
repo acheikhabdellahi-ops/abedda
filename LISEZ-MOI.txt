@@ -1,19 +1,26 @@
-LEOUIN لعوين — نشر التطبيق على GitHub
+LEOUIN لعوين — محتوى التطبيق وملفاته
 
-1) أنشئ حسابًا على github.com (اسم المستخدم يظهر في الرابط).
-2) أنشئ مستودعًا Public اسمه : اسم-المستخدم.github.io
-3) Add file > Upload files : ارفع كل ملفات هذا المجلد (لا ملف ZIP)، ثم Commit changes.
-4) Settings > Pages > Source : Deploy from a branch > main > /(root) > Save.
-5) بعد دقائق يفتح التطبيق على : https://اسم-المستخدم.github.io/
+رابط التطبيق : https://acheikhabdellahi-ops.github.io/abedda/
 
-للتعديل :
-- contenu.js : تاريخ البكالوريا (DATE_BAC) وتاريخ ختم الدروس الإعدادية (DATE_BREVET)، رقم واتساب، أثمان الكتب (TARIFS)، ودروس 7D.
-- contenu-3as.js و contenu-4as.js : دروس 3AS و 4AS.
-- cahier-*.js و images-*.js : دروس وصور 1AS و 2AS وتكنولوجيا ومعلوماتية 3AS.
-- resumes.js : ملخصات 3AS و 4AS المنظمة.
+الأقسام بالترتيب :
+1) 1AS : رياضيات (cahier-m1.js) ، تكنولوجيا (cahier-t1.js) ، معلوماتية (cahier-i1.js)
+2) 2AS : رياضيات (cahier-m2.js) ، فيزياء وكيمياء (cahier-p2.js) ، تكنولوجيا (cahier-t2.js) ، معلوماتية (cahier-i2.js)
+3) 3AS : رياضيات وفيزياء وكيمياء (contenu-3as.js) ، تكنولوجيا (cahier-t3.js) ، معلوماتية (cahier-i3.js)
+4) 4AS : رياضيات وفيزياء وكيمياء (contenu-4as.js)
+5) 5C/D : رياضيات (cahier-m5.js)
+6) 6C/D : رياضيات (cahier-m6.js)
+7) 7D : رياضيات وفيزياء وكيمياء (contenu.js)
+
+في كل فصل : ملخص ، 25 سؤال QCM ، 10 تمارين محلولة ، رسوم متحركة ، درس متحرك.
+
+ملفات أخرى :
+- contenu.js : تاريخ البكالوريا وتاريخ ختم الدروس الإعدادية ، رقم واتساب ، أثمان الكتب.
+- images-*.js : صور الدروس. resumes.js : ملخصات 3AS و4AS.
+- plus-*.js : أسئلة وتمارين إضافية.
+- animations.js و animations2.js و animations3.js و simulations.js : الرسوم المتحركة ومحاكيات PhET.
 - videos.js : قائمة الفيديوهات. لإضافة فيديو : ارفع ملف mp4 (أقل من 25 Mo) وأضف سطرًا.
-- plus-….js : الأسئلة والتمارين الإضافية لكل صف (25 سؤالًا و10 تمارين في كل فصل).
-- animations.js و animations2.js و simulations.js : الرسوم المتحركة وروابط محاكيات PhET.
-لا تغيّر livres.js ولا الملفات .bin : هي الكتب المشفرة ومفاتيحها.
+- livres.js و livres2.js والملفات .bin : الكتب المشفرة ومفاتيحها ، لا تغيّرها.
+
+للتحديث : Add file > Upload files ، ثم Commit changes ، ثم انتظر علامة النجاح الخضراء في صفحة Actions.
+
 لا ترفع أبدًا ملف «Codes livres Leouin.xlsx» : فيه رموز التفعيل.
-.
